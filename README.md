@@ -9,7 +9,7 @@ Completed in December 2026, with all experiments run again in January 2027. Two 
 - Longer training and a 10 % reduction of the learning rate.
 - Both networks trained with 1,000, 10,000 and 50,000 images.
 
-The text and comments in the notebook are in Spanish.
+The text and comments are in English; the code names and the printed outputs are in Spanish.
 
 ## Results
 Test accuracy with a learning rate of 0.01, the best for both networks. "Best epoch" is the one with the lowest validation loss.
@@ -29,9 +29,7 @@ Test accuracy with a learning rate of 0.01, the best for both networks. "Best ep
 - Reducing the learning rate by 10 % did not improve the result.
 
 ## Limitations
-- Each configuration was trained only once, and results change between runs.
-- The test set was also used for validation and to choose the learning rate and the best epoch, so these figures are optimistic.
-- The networks overfit: training accuracy keeps rising after the validation loss stops improving.
+Each configuration was trained once. The test set was also used to choose the learning rate and the best epoch, so the figures are optimistic.
 
 ## How to run
 Open the notebook in Google Colab with a GPU and run all cells. It asks for access to Google Drive, where it saves each finished run so that it can resume if the session disconnects. CIFAR-10 is downloaded automatically by Keras.
