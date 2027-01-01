@@ -20,6 +20,10 @@ Test accuracy with a learning rate of 0.01, the best for both networks. "Best ep
 | 10,000 (40 epochs) | 54.52 % / 57.76 % | 50.35 % / 58.58 % |
 | 50,000 (45 epochs) | 72.99 % / 77.73 % | 72.94 % / 78.67 % |
 
+![Validation loss and accuracy of both networks with 50,000 images](images/comparison_50000.png)
+
+*Both networks trained with 50,000 images: validation loss (left) and validation accuracy (right). "normal" is the plain network.*
+
 - The residual network reaches its best epoch much sooner (epoch 6 against 23 with 50,000 images). With 10,000 and 50,000 images the accuracy of both is similar.
 - With 1,000 images the plain network barely learns and ends at chance level.
 - Reducing the learning rate by 10 % did not improve the result.
