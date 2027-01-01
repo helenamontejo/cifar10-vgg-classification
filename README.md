@@ -1,6 +1,6 @@
 # Image classification with VGG networks on CIFAR-10
 
-Signal analysis coursework, completed in December 2026, with all experiments run again in January 2027. Two convolutional networks in Keras classify the 10 classes of CIFAR-10: a VGG-16 style network and the same network with residual connections in blocks 2 to 5.
+Completed in December 2026, with all experiments run again in January 2027. Two convolutional networks in Keras classify the 10 classes of CIFAR-10: a VGG-16 style network and the same network with residual connections in blocks 2 to 5.
 
 ## Contents
 `vgg_cifar10_experiments.ipynb` runs the 14 training runs and keeps their curves and a final table:
